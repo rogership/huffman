@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Arquivos do corpus não vão para o repositório (enunciado, Parte II):
+# só os casos de borda, que são pequenos e gerados por script.
+corpus/*
+!corpus/casos_borda/
+!corpus/.gitkeep
+
+# Saídas do compactador
+*.huff
+*.dec
+
+# Editor / sistema
+.vscode/
+*.code-workspace
+.DS_Store
