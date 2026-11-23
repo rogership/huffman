@@ -9,10 +9,17 @@ Projeto da disciplina **ENE0211 – Teoria da Informação** (UnB, 2º/2026), Pr
 | Roger | _a preencher_ |
 | _a preencher_ | _a preencher_ |
 
-## Requisitos
+## Requisitos e configuração
 
-- Python 3.10 ou superior
+- Python 3.12
 - Somente a biblioteca padrão do Python (nenhuma biblioteca que implemente Huffman)
+
+Ambiente com conda:
+
+```bash
+conda env create -f environment.yml
+conda activate huffman_project
+```
 
 ## Uso
 
