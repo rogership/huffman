@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 .venv/
 .pytest_cache/
+.ipynb_checkpoints/
 
 # Arquivos do corpus não vão para o repositório (enunciado, Parte II):
 # só os casos de borda, que são pequenos e gerados por script.
@@ -16,5 +17,25 @@ corpus/*
 
 # Editor / sistema
 .vscode/
+.idea/
 *.code-workspace
+*.swp
 .DS_Store
+
+# Configurações locais e segredos
+.env
+.env.*
+.claude/
+
+# Implementação de referência gerada pelo Claude (fora do repositório)
+claude_referencia/
+
+# Relatório (entregue em PDF à parte; contém a matrícula)
+relatorio
+
+# Saídas dos experimentos (huff, descompactados, png)
+resultados/saidas/
+
+# Dados pessoais: saídas com a matrícula e caminhos locais da máquina
+resultados/fonte_sintetica.txt
+resultados/resumo_analise.md
